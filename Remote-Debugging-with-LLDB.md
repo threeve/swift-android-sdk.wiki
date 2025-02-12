@@ -186,6 +186,12 @@ Then set a breakpoint, hit `Start Debugging` from the Debug tab, and you should 
 
 <img width="1152" alt="Screenshot 2025-02-11 at 8 35 01 PM" src="https://github.com/user-attachments/assets/b1219736-ba38-4b61-8488-7e17a9925721" />
 
+## TODO
+
+Show how to debug a library used by a Kotlin app.
+This is possible, but requires slightly different commands.
+In particular, I'm not sure how to launch the app through `lldb` yet, but launching the app through `adb` then attaching to the pid works just fine, but makes it hard to debug startup/initialization code.
+
 ## Future Enhancements
 
 - Extend vscode-swift to support Android, or create a companion extension
